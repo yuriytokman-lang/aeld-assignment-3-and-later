@@ -1,5 +1,4 @@
 #!/bin/sh
-make -C "$(dirname "$0")" clean && make -C "$(dirname "$0")"
 # Tester script for assignment 1 and assignment 2
 # Author: Siddhant Jajoo
 
